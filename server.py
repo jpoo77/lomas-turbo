@@ -265,6 +265,8 @@ class Handler(BaseHTTPRequestHandler):
             if path in ("/", "/index.html"):
                 html = (Path(__file__).parent / "index.html").read_bytes()
                 return self._send(200, html, "text/html; charset=utf-8")
+            if path == "/api/datos":  # dorsales y museo, editables en datos.json
+                return self._send(200, (Path(__file__).parent / "datos.json").read_bytes())
             if path in ("/logo.png", "/logo.jpg"):
                 f = Path(__file__).parent / path.lstrip("/")
                 return self._send(200, f.read_bytes(), "image/png" if path.endswith("png") else "image/jpeg")

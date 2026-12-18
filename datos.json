@@ -1,0 +1,12 @@
+{
+  "dorsales": {},
+  "museo": {
+    "trofeos": [],
+    "temporadas": [],
+    "records": [],
+    "momentos": [
+      {"fecha": "2026", "titulo": "Fundación del club", "texto": "El escudo marca el año de fundación: 2026."},
+      {"fecha": "2026", "titulo": "Playoffs de la Liga Virtual Argentina", "texto": "Lomas Turbo llegó a los playoffs de la Liga Virtual Argentina y quedó eliminado ante Los CogeAbuelas."}
+    ]
+  }
+}
