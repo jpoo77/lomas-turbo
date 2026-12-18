@@ -3,7 +3,9 @@
 Uso:  python server.py     y abrir  http://localhost:8000
 Solo usa la librería estándar de Python (3.9 o más nueva). No hay que instalar nada.
 """
+import base64
 import json
+import signal
 import os
 import time
 import threading
@@ -50,6 +52,95 @@ _club = {"id": CLUB_ID, "name": CLUB_NAME}
 HIST = Path(os.environ.get("DATA_DIR", str(Path(__file__).parent))) / "history.json"  # DATA_DIR: carpeta con disco persistente (hosting)
 _hlock = threading.Lock()
 
+# ---- Copia del historial en GitHub (rama "datos") para que no se pierda cuando el hosting reinicia ----
+GH_TOKEN = os.environ.get("GH_TOKEN", "")
+GH_REPO = os.environ.get("GH_REPO", "")  # ej: usuario/lomas-turbo
+GH_BRANCH = os.environ.get("GH_BRANCH", "datos")
+_gh = {"sha": None, "dirty": False}
+
+
+def gh(method, path, body=None, raw=False):
+    req = urllib.request.Request(
+        "https://api.github.com/repos/" + GH_REPO + path,
+        data=json.dumps(body).encode() if body is not None else None,
+        method=method,
+        headers={
+            "Authorization": "Bearer " + GH_TOKEN,
+            "Accept": "application/vnd.github.raw+json" if raw else "application/vnd.github+json",
+            "User-Agent": "lomas-turbo",
+            "Content-Type": "application/json",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        data = r.read()
+    return data if raw else json.loads(data or b"{}")
+
+
+def gh_branch():
+    try:
+        gh("GET", f"/git/ref/heads/{GH_BRANCH}")
+        return
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+    main = gh("GET", "/git/ref/heads/main")["object"]["sha"]
+    gh("POST", "/git/refs", {"ref": f"refs/heads/{GH_BRANCH}", "sha": main})
+
+
+def gh_pull():
+    """Al arrancar: trae el historial guardado en GitHub y lo une con el local."""
+    gh_branch()
+    try:
+        meta = gh("GET", f"/contents/history.json?ref={GH_BRANCH}")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return
+        raise
+    _gh["sha"] = meta.get("sha")
+    remote = json.loads(gh("GET", f"/contents/history.json?ref={GH_BRANCH}", raw=True).decode("utf-8") or "{}")
+    with _hlock:
+        try:
+            local = json.loads(HIST.read_text(encoding="utf-8")) if HIST.exists() else {}
+        except Exception:
+            local = {}
+        remote.update(local)
+        HIST.write_text(json.dumps(remote, ensure_ascii=False), encoding="utf-8")
+
+
+def gh_push():
+    with _hlock:
+        if not _gh["dirty"] or not HIST.exists():
+            return
+        content = HIST.read_bytes()
+        _gh["dirty"] = False
+    body = {"message": "Actualizar historial", "branch": GH_BRANCH, "content": base64.b64encode(content).decode()}
+    for _ in range(2):
+        if _gh["sha"]:
+            body["sha"] = _gh["sha"]
+        try:
+            _gh["sha"] = gh("PUT", "/contents/history.json", body)["content"]["sha"]
+            return
+        except urllib.error.HTTPError as e:
+            if e.code in (409, 422):  # el archivo cambió: pedir el sha actual y reintentar
+                try:
+                    _gh["sha"] = gh("GET", f"/contents/history.json?ref={GH_BRANCH}").get("sha")
+                except Exception:
+                    _gh["sha"] = None
+                continue
+            break
+        except Exception:
+            break
+    _gh["dirty"] = True
+
+
+def gh_sync():
+    while True:
+        time.sleep(600)  # sube los cambios cada 10 minutos
+        try:
+            gh_push()
+        except Exception:
+            _gh["dirty"] = True
+
 
 def save_history(mtype, matches):
     """Guarda cada partido que EA devuelve, para no perder los que pasan de los últimos 10."""
@@ -64,6 +155,7 @@ def save_history(mtype, matches):
             mid = str(m.get("matchId") or m.get("timestamp"))
             data[mid] = {"type": mtype, "m": m}
         HIST.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        _gh["dirty"] = True
 
 
 def poller():
@@ -225,5 +317,20 @@ class Handler(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     print(f"Lomas Turbo FC -> http://localhost:{PORT}  (club: {CLUB_NAME}, plataforma: {PLATFORM})")
+    if GH_TOKEN and GH_REPO:
+        try:
+            gh_pull()
+            print("Historial restaurado desde GitHub")
+        except Exception as e:
+            print("No se pudo restaurar el historial desde GitHub:", e)
+        threading.Thread(target=gh_sync, daemon=True).start()
+
+        def _bye(*a):  # el hosting avisa antes de apagar: subir lo pendiente
+            try:
+                gh_push()
+            finally:
+                os._exit(0)
+
+        signal.signal(signal.SIGTERM, _bye)
     threading.Thread(target=poller, daemon=True).start()  # guarda partidos cada 5 min
     ThreadingHTTPServer(("0.0.0.0", PORT), Handler).serve_forever()
