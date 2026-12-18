@@ -191,7 +191,7 @@ async function header(){
   <div class="kp"><div class="kpi"><b data-to="${w}" style="color:var(--win)">0</b><span>Ganados</span></div><div class="kpi"><b data-to="${e}" style="color:var(--draw)">0</b><span>Empatados</span></div><div class="kpi"><b data-to="${l}" style="color:var(--loss)">0</b><span>Perdidos</span></div>
   <div class="kpi"><b data-to="${num(o.goals)}">0</b><span>Goles a favor</span></div><div class="kpi"><b data-to="${num(o.goalsAgainst)}">0</b><span>Goles en contra</span></div><div class="kpi"><b data-to="${w+e+l}">0</b><span>Partidos</span></div></div>`;
   $("rec").querySelectorAll("b").forEach(b=>{const to=+b.dataset.to,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1000);b.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)});
-  setForm((Array.isArray(lm)?lm:[]).map(result).sort((a,b)=>a.ts-b.ts).slice(-10));if(rs.length){const l=rs[rs.length-1];if(l.res==="W"&&Date.now()/1000-l.ts<172800)setTimeout(confetti,600)}lastOk=Date.now()}
+  const rs=(Array.isArray(lm)?lm:[]).map(result).sort((a,b)=>a.ts-b.ts).slice(-10);setForm(rs);if(rs.length){const l=rs[rs.length-1];if(l.res==="W"&&Date.now()/1000-l.ts<172800)setTimeout(confetti,600)}lastOk=Date.now()}
 function setForm(rs){$("form").innerHTML=rs.map(r=>`<span class="d ${r.res}" title="${r.gf}-${r.ga} vs ${esc(r.opp)}"></span>`).join("");$("fl").textContent=rs.length?`Últimos ${rs.length} de liga`:"";
   if(!$("boost").firstChild)$("boost").innerHTML=boostSvg()+`<small id="bs"></small>`;
   const n=rs.length,pts=rs.reduce((a,r)=>a+(r.res==="W"?3:r.res==="D"?1:0),0),pct=n?Math.round(pts/(n*3)*100):0;
