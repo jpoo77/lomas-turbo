@@ -1,0 +1,662 @@
+{
+ "completo": false,
+ "record": {
+  "partidos": 32,
+  "victorias": 18,
+  "empates": 7,
+  "derrotas": 7,
+  "golesFavor": 47,
+  "golesContra": 35
+ },
+ "partidos": [
+  {
+   "fecha": "2026-12-10",
+   "torneo": "3ra Div - Legacy",
+   "local": "Lomas Turbo FC",
+   "visitante": "Sportivo Oeste",
+   "golesLocal": 1,
+   "golesVisitante": 0
+  },
+  {
+   "fecha": "2026-12-10",
+   "torneo": "3ra Div - Legacy",
+   "local": "Lomas Turbo FC",
+   "visitante": "El Salchicha FC",
+   "golesLocal": 1,
+   "golesVisitante": 0
+  },
+  {
+   "fecha": "2026-12-08",
+   "torneo": "3ra Div - Legacy",
+   "local": "Hiroshimaa",
+   "visitante": "Lomas Turbo FC",
+   "golesLocal": 0,
+   "golesVisitante": 1
+  },
+  {
+   "fecha": "2026-12-08",
+   "torneo": "3ra Div - Legacy",
+   "local": "Lomas Turbo FC",
+   "visitante": "800Dolares Fc",
+   "golesLocal": 3,
+   "golesVisitante": 1
+  },
+  {
+   "fecha": "2026-12-08",
+   "torneo": "3ra Div - Legacy",
+   "local": "Club Atlético Libertad eSports",
+   "visitante": "Lomas Turbo FC",
+   "golesLocal": 3,
+   "golesVisitante": 1
+  },
+  {
+   "fecha": "2026-12-03",
+   "torneo": "3ra Div - Legacy",
+   "local": "Lomas Turbo FC",
+   "visitante": "Real Pipinho FC",
+   "golesLocal": 1,
+   "golesVisitante": 4
+  },
+  {
+   "fecha": "2026-12-03",
+   "torneo": "3ra Div - Legacy",
+   "local": "Los CogeAbuelas",
+   "visitante": "Lomas Turbo FC",
+   "golesLocal": 0,
+   "golesVisitante": 1
+  },
+  {
+   "fecha": "2026-12-03",
+   "torneo": "3ra Div - Legacy",
+   "local": "Lomas Turbo FC",
+   "visitante": "Platinum CA",
+   "golesLocal": 1,
+   "golesVisitante": 1
+  },
+  {
+   "fecha": "2026-12-01",
+   "torneo": "3ra Div - Legacy",
+   "local": "Centenario eSports",
+   "visitante": "Lomas Turbo FC",
+   "golesLocal": 2,
+   "golesVisitante": 1
+  },
+  {
+   "fecha": "2026-12-01",
+   "torneo": "3ra Div - Legacy",
+   "local": "Lomas Turbo FC",
+   "visitante": "Academia Decana",
+   "golesLocal": 4,
+   "golesVisitante": 1
+  },
+  {
+   "fecha": "2026-12-01",
+   "torneo": "3ra Div - Legacy",
+   "local": "LOS CHUKY FC",
+   "visitante": "Lomas Turbo FC",
+   "golesLocal": 0,
+   "golesVisitante": 4
+  },
+  {
+   "fecha": "2026-09-17",
+   "torneo": "Legacy 3ra Div (Liga despedida FC26)",
+   "local": "ETERNO POTRERO ESPORTS",
+   "visitante": "Lomas Turbo FC",
+   "golesLocal": 1,
+   "golesVisitante": 1
+  }
+ ],
+ "playoffs": [
+  {
+   "torneo": "Playoffs",
+   "local": "Los CogeAbuelas",
+   "visitante": "Lomas Turbo FC",
+   "golesLocal": 2,
+   "golesVisitante": 2,
+   "jugadores": {
+    "local": [
+     {
+      "nick": "renatog126u",
+      "nombre": "Renato Galarreta",
+      "cal": 8.8,
+      "goles": 1,
+      "asist": 0,
+      "mvp": true
+     },
+     {
+      "nick": "Nosoyfran_2170",
+      "nombre": "Pela",
+      "cal": 8.4,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "ELTurbo442",
+      "nombre": "Facundo Bogado",
+      "cal": 7.8,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "77-Locky",
+      "nombre": "Alejandro",
+      "cal": 7.3,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Vikingo_1097",
+      "nombre": "Roman ravera",
+      "cal": 7.2,
+      "goles": 0,
+      "asist": 1,
+      "mvp": false
+     },
+     {
+      "nick": "Zurdon",
+      "nombre": "Indio",
+      "cal": 7.2,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Megatron_2055",
+      "nombre": "Ezequiel",
+      "cal": 7.1,
+      "goles": 1,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "YT_Axtro_12",
+      "nombre": "Martín Yáñez Donoso",
+      "cal": 6.9,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Lautym9",
+      "nombre": "Lauty Montenegro",
+      "cal": 6.0,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Aphrodi-one",
+      "nombre": "Brayan vergara",
+      "cal": 4.8,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Fede52",
+      "nombre": "Federico Perez",
+      "cal": 3.0,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     }
+    ],
+    "visitante": [
+     {
+      "nick": "Vorm5",
+      "nombre": "Jose Oliva",
+      "cal": 7.7,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Mrlucario608",
+      "nombre": "Cristobal",
+      "cal": 7.6,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "lucho2v",
+      "nombre": "Luis Vaz",
+      "cal": 7.3,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "TH3_SAANTY",
+      "nombre": "Santiago",
+      "cal": 7.2,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "fenaks__",
+      "nombre": "fenaks",
+      "cal": 7.1,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Cbx250rojo_kpo18",
+      "nombre": "Victor santamaria",
+      "cal": 7.0,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Bostero5230",
+      "nombre": "Maxi",
+      "cal": 6.9,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "SebaGerhard",
+      "nombre": "Sebastian",
+      "cal": 6.9,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "nachofisso10",
+      "nombre": "Ignacio Fissore",
+      "cal": 6.9,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "The_xXMarcoXx",
+      "nombre": "Marco Saucedo",
+      "cal": 6.5,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "jpoo77",
+      "nombre": "Juan Ochoa",
+      "cal": 4.9,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     }
+    ]
+   }
+  },
+  {
+   "torneo": "Playoffs",
+   "local": "Lomas Turbo FC",
+   "visitante": "Los CogeAbuelas",
+   "golesLocal": 0,
+   "golesVisitante": 2,
+   "jugadores": {
+    "local": [
+     {
+      "nick": "Vorm5",
+      "nombre": "Jose Oliva",
+      "cal": 7.7,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "The_xXMarcoXx",
+      "nombre": "Marco Saucedo",
+      "cal": 7.4,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "TH3_SAANTY",
+      "nombre": "Santiago",
+      "cal": 7.3,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "SebaGerhard",
+      "nombre": "Sebastian",
+      "cal": 7.2,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Mrlucario608",
+      "nombre": "Cristobal",
+      "cal": 6.7,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Cbx250rojo_kpo18",
+      "nombre": "Victor santamaria",
+      "cal": 6.6,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "fenaks__",
+      "nombre": "fenaks",
+      "cal": 6.6,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "lucho2v",
+      "nombre": "Luis Vaz",
+      "cal": 6.3,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "nachofisso10",
+      "nombre": "Ignacio Fissore",
+      "cal": 6.2,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Nicoavila2025",
+      "nombre": "Nicolás avila",
+      "cal": 5.9,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "jpoo77",
+      "nombre": "Juan Ochoa",
+      "cal": 5.6,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     }
+    ],
+    "visitante": [
+     {
+      "nick": "Zurdon",
+      "nombre": "Indio",
+      "cal": 8.6,
+      "goles": 1,
+      "asist": 0,
+      "mvp": true
+     },
+     {
+      "nick": "renatog126u",
+      "nombre": "Renato Galarreta",
+      "cal": 8.4,
+      "goles": 0,
+      "asist": 1,
+      "mvp": false
+     },
+     {
+      "nick": "Nosoyfran_2170",
+      "nombre": "Pela",
+      "cal": 8.2,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Fede52",
+      "nombre": "Federico Perez",
+      "cal": 7.6,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Vikingo_1097",
+      "nombre": "Roman ravera",
+      "cal": 7.6,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "gdm8080",
+      "nombre": "gonzalo meier",
+      "cal": 7.4,
+      "goles": 1,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "YT_Axtro_12",
+      "nombre": "Martín Yáñez Donoso",
+      "cal": 7.3,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "77-Locky",
+      "nombre": "Alejandro",
+      "cal": 7.2,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "ELTurbo442",
+      "nombre": "Facundo Bogado",
+      "cal": 7.0,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Aphrodi-one",
+      "nombre": "Brayan vergara",
+      "cal": 6.9,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     },
+     {
+      "nick": "Lautym9",
+      "nombre": "Lauty Montenegro",
+      "cal": 3.0,
+      "goles": 0,
+      "asist": 0,
+      "mvp": false
+     }
+    ]
+   }
+  }
+ ],
+ "rankings": [
+  {
+   "titulo": "Goleadores históricos",
+   "unidad": "goles",
+   "items": [
+    {
+     "nick": "nachofisso10",
+     "nombre": "Ignacio Fissore",
+     "valor": 13
+    },
+    {
+     "nick": "jpoo77",
+     "nombre": "Juan Ochoa",
+     "valor": 2
+    },
+    {
+     "nick": "ReecoTMT",
+     "nombre": "Ezequiel",
+     "valor": 1
+    },
+    {
+     "nick": "Vegamijaael",
+     "nombre": "Leonardo Mijael Mendez Vega",
+     "valor": 1
+    },
+    {
+     "nick": "fenaks__",
+     "nombre": "fenaks",
+     "valor": 1
+    }
+   ]
+  },
+  {
+   "titulo": "Máximos asistidores",
+   "unidad": "asist.",
+   "items": [
+    {
+     "nick": "fenaks__",
+     "nombre": "fenaks",
+     "valor": 5
+    },
+    {
+     "nick": "lucho2v",
+     "nombre": "Luis Vaz",
+     "valor": 3
+    },
+    {
+     "nick": "TH3_SAANTY",
+     "nombre": "Santiago",
+     "valor": 2
+    },
+    {
+     "nick": "Nicoavila2025",
+     "nombre": "Nicolás avila",
+     "valor": 2
+    },
+    {
+     "nick": "Francko_21",
+     "nombre": "Franco Di Stefano",
+     "valor": 1
+    }
+   ]
+  },
+  {
+   "titulo": "Vallas invictas (arqueros)",
+   "unidad": "vallas",
+   "items": [
+    {
+     "nick": "Elperroloko87",
+     "nombre": "Lean",
+     "valor": 3
+    },
+    {
+     "nick": "jpoo77",
+     "nombre": "Juan Ochoa",
+     "valor": 1
+    }
+   ]
+  },
+  {
+   "titulo": "Más veces MVP",
+   "unidad": "MVP",
+   "items": [
+    {
+     "nick": "nachofisso10",
+     "nombre": "Ignacio Fissore",
+     "valor": 3
+    },
+    {
+     "nick": "Bostero5230",
+     "nombre": "Maxi",
+     "valor": 1
+    },
+    {
+     "nick": "Elvaleevaldez2",
+     "nombre": "Valentin Valdez",
+     "valor": 1
+    },
+    {
+     "nick": "Elperroloko87",
+     "nombre": "Lean",
+     "valor": 1
+    },
+    {
+     "nick": "Cbx250rojo_kpo18",
+     "nombre": "Victor santamaria",
+     "valor": 1
+    }
+   ]
+  },
+  {
+   "titulo": "Mejor promedio (mín. 2 PJ)",
+   "unidad": "pts",
+   "items": [
+    {
+     "nick": "nachofisso10",
+     "nombre": "Ignacio Fissore",
+     "valor": 7.49
+    },
+    {
+     "nick": "TH3_SAANTY",
+     "nombre": "Santiago",
+     "valor": 7.34
+    },
+    {
+     "nick": "Bostero5230",
+     "nombre": "Maxi",
+     "valor": 7.3
+    },
+    {
+     "nick": "Elvaleevaldez2",
+     "nombre": "Valentin Valdez",
+     "valor": 7.3
+    },
+    {
+     "nick": "laime123",
+     "nombre": "mateo laime",
+     "valor": 7.21
+    }
+   ]
+  },
+  {
+   "titulo": "Más partidos jugados",
+   "unidad": "PJ",
+   "items": [
+    {
+     "nick": "fenaks__",
+     "nombre": "fenaks",
+     "valor": 12
+    },
+    {
+     "nick": "bxutyyyy",
+     "nombre": "Lautaro Farias",
+     "valor": 10
+    },
+    {
+     "nick": "nachofisso10",
+     "nombre": "Ignacio Fissore",
+     "valor": 10
+    },
+    {
+     "nick": "lucho2v",
+     "nombre": "Luis Vaz",
+     "valor": 10
+    },
+    {
+     "nick": "The_xXMarcoXx",
+     "nombre": "Marco Saucedo",
+     "valor": 9
+    }
+   ]
+  }
+ ]
+}
